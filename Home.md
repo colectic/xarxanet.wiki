@@ -1,1 +1,5 @@
-Welcome to the xarxanet wiki!
+# Wiki Xarxanet
+* Core
+* Mòduls de terceres parts
+* Desenvolupaments propis
+* Pedaços
