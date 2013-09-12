@@ -2,4 +2,4 @@
 * Core
 * Mòduls de terceres parts
 * Desenvolupaments propis
-* [Pedaços]
+* [Pedaços](Pedaços)
