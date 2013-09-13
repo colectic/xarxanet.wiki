@@ -1,7 +1,6 @@
 ### Core
 
 ### Modules
-
 Mòdul             | Codi     | Autor        | Descripció
 ----------------- | -------- | ------------ | ---------------------------------------------------------------
 Poll              | XN-PL001 | @fcasanellas | Mostra sempre la llista d'enquestes
