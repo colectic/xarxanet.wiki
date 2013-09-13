@@ -7,10 +7,10 @@ Poll | XN-PL001 | @fcasanellas | Mostra sempre la llista d'enquestes
 Apachesolr Panels | XN-AP001 | @fcasanellas | Permet crear plantilles exclusives per a filtres concrets
 Feeds | XN-FE001 | @fcasanellas | Split a comma separated list of tags
 Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
-Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
-Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
-Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
-Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
-Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
+Simplenews | XN-SN002 | @fcasanellas | Modifica la posició del trigger d'enviament
+Simplenews | XN-SN003 | @fcasanellas | Elimina el pas previ a la pagina de confirmació
+Simplenews | XN-SN004 | @fcasanellas | Afegeix action de subscripció a butlletins
+Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
+Simplenews | XN-SN006 | @fcasanellas | Envia els correus de confirmació per MIMEMail
 
 ### Themes
