@@ -13,5 +13,6 @@ Simplenews | XN-SN004 | @fcasanellas | Afegeix action de subscripció a butlleti
 Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
 Simplenews | XN-SN006 | @fcasanellas | Envia els correus de confirmació per MIMEMail
 CCK | XN-CCK001 | @fcasanellas | Comptabilitza la llargada dels camps de text sense etiquetes HTML
+CCK | XN-CCKTMP1 | @fcasanellas | TEMPORAL! Només per al període de transeció als 200 caràcters
 
 ### Themes
