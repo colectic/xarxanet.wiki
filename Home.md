@@ -1,4 +1,4 @@
 * Core
-* [Mòduls i temes de terceres parts](Terceres parts)
-* [Desenvolupaments propis](Desenvolupaments propis)
+* [Mòduls i temes de terceres parts](wiki/Terceres parts)
+* [Desenvolupaments propis](wiki/Desenvolupaments propis)
 * [Pedaços](wiki/Pedaços)
