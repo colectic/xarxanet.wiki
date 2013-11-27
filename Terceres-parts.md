@@ -23,15 +23,13 @@ contemplate | 6.x-1.1 | 7.x-1.0-rc3 | Sí | Sembla que a D7 s'ha d'acabar exting
 content_access | 6.x-1.1 | 7.x-1.2-beta2 | Sí | |
 context | 6.x-3.0 | 7.x-3.1 | Sí | |
 ctools | 6.x-1.8 | 7.x-1.3 | Sí | |
-custom | | | |
-custom_breadcrumbs | | | |
-customerror | | | |
-date | | | |
-devel | | | |
-dhtml_menu | | | |
-drupalforfirebug | | | |
-elysia_cron | | | |
-excelimport | | | |
+custom_breadcrumbs | 6.x-2.x-dev | 7.x-2.0-alpha3 | Sí | |
+customerror | 6.x-1.1 | 7.x-1.0 | Sí | |
+date | 6.x-2.8 | 7.x-2.6 | Sí | |
+devel | 6.x-1.18 | 7.x-1.3 | No. Desactivat | |
+dhtml_menu | 6.x-3.5 | 7.x-1.0-beta1 | Sí | |
+drupalforfirebug | 6.x-1.3 | 7.x-1.4 | No. Desactivat | |
+elysia_cron | 6.x-2.1 | 7.x-2.1 | No. Desactivat | |
 fb_social | | | |
 fckeditor | | | |
 features | | | |
