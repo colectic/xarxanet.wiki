@@ -1,7 +1,9 @@
 ### Mòduls
 Mòdul     | En ús | Migrat
 --------- | ----- | ------
-abast | |
+abast | No. Era per subscriure's a l'Abast des de Xarxanet |
+aux_functions | Sí. Analitzar per què es pot substituir |
+aux_subs | No. Era per mostrar els subscriptors dels antics butlletins
 cercador_agenda | |
 cercador_recursos | |
 equiblocks | |
