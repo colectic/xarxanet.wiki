@@ -1,30 +1,28 @@
 ### Mòduls
-Mòdul                     | Versió actual | Versió D7 | En ús | Alternatives
-------------------------- | ------------- | --------- | ----- | -----------------------
-admin_menu | | | |
-admin_theme | | | |
-advuser | | | |
-apachesolr | | | |
-apachesolr_panels | | | |
-autoassignrole | | | |
-autoload | | | |
-aux_functions | | | |
-aux_subs | | | |
-better_exposed_filters | | | |
-better_formats | | | |
-block_class | | | |
-calendar | | | |
-captcha | | | |
-cck | | | |
-chart | | | |
-checkbox_validate | | | |
-ckeditor | | | |
-colorpicker | | | |
-computed_field | | | |
-contemplate | | | |
-content_access | | | |
-context | | | |
-ctools | | | |
+Mòdul                     | Versió actual | Versió D7 | En ús | Alternatives | Patch
+------------------------- | ------------- | --------- | ----- | ------------ | ---------
+admin_menu | 6.x-1.8 | 7.x-3.0-rc4 | Sí, proveeix el menú superior d'administració | |
+admin_theme | 6.x-1.3 | 7.x-1.0 | Sí | |
+advuser | 6.x-2.3 | 7.x-3.0-beta1 | Sí | |
+apachesolr | 6.x-1.2 | 7.x-1.6 | Sí | |
+apachesolr_panels | 6.x-1.0-beta1 | 7.x-1.1 | Sí | | XN-AP001
+autoassignrole | 6.x-1.2 | 7.x-1.0-beta1 | Revisar. Sembla que només s'utilitza per assignar automaticament el rol subscriptor | |
+autoload | 6.x-2.1 | | És dependència d'altres mòduls | D7 ja conté aquesta funcionalitat |
+better_exposed_filters | 6.x-1.0 | 7.x-3.0-beta3 | Sí | |
+better_formats | 6.x-1.1 | 7.x-1.0-beta1 |Sí | |
+block_class | 6.x-1.4 | 7.x-2.1 | Sí | |
+calendar | 6.x-2.4 | 7.x-3.4 | Sí | |
+captcha | 6.x-2.4 | 7.x-1.0 | Sí | |
+cck | 6.x-3.0-alpha3 | | Sí | D7 ja conté aquesta funcionalitat | XN-CCK001, XN-CCKTMP1
+chart | 6.x-1.3 | 7.x-1.1 | Sí | |
+checkbox_validate | 6.x-2.1 | | Sí. Requerit per Legal | D7 ja conté aquesta funcionalitat |
+ckeditor | 6.x-1.1 | 7.x-1.13 | Sí | |
+colorpicker | 6.x-2.0 | | No sembla que s'utilitzi en cap formulari | |
+computed_field | 6.x-1.0 | 7.x-1.0-beta1 | Sí | |
+contemplate | 6.x-1.1 | 7.x-1.0-rc3 | Sí | Sembla que a D7 s'ha d'acabar extingint |
+content_access | 6.x-1.1 | 7.x-1.2-beta2 | Sí | |
+context | 6.x-3.0 | 7.x-3.1 | Sí | |
+ctools | 6.x-1.8 | 7.x-1.3 | Sí | |
 custom | | | |
 custom_breadcrumbs | | | |
 customerror | | | |
