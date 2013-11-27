@@ -9,9 +9,9 @@ cercador_agenda | No. Desactivat |
 cercador_recursos | No. Desactivat |
 equiblocks | No. Bloc de login en desús |
 equi_cerca | Sí. Implementa un hook per la cerca amb ApacheSolr |
-equi_links | |
-equi_sched | |
-equi_tagadelic | |
+equi_links | No. Enllaça paraules de tot el portal, no sembla que s'estigui utilitzant |
+equi_sched | Sí. Afegeix un camp de publicació automàtica als nodes, no sé si realment s'utilitza |
+equi_tagadelic | Sí. Investigar |
 excelimport | No. Servia per importar subscriptors als antics butlletins
 simplenews_sending_time | |
 teb_toolbox | |
