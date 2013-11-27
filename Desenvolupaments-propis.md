@@ -4,8 +4,10 @@ Mòdul     | En ús | Migrat
 abast | No. Era per subscriure's a l'Abast des de Xarxanet |
 aux_functions | Sí. Analitzar per què es pot substituir |
 aux_subs | No. Era per mostrar els subscriptors dels antics butlletins
-cercador_agenda | |
-cercador_recursos | |
+custom / rss_portals_xarxanet | Revisar. Agregador de RSS per a portals de Xarxanet
+cercador_agenda | No. Desactivat |
+cercador_recursos | No. Desactivat |
+excelimport | No. Servia per importar subscriptors als antics butlletins
 equiblocks | |
 equi_cerca | |
 equi_links | |
