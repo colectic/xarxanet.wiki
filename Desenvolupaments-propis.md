@@ -7,12 +7,12 @@ aux_subs | No. Era per mostrar els subscriptors dels antics butlletins
 custom / rss_portals_xarxanet | Revisar. Agregador de RSS per a portals de Xarxanet
 cercador_agenda | No. Desactivat |
 cercador_recursos | No. Desactivat |
-excelimport | No. Servia per importar subscriptors als antics butlletins
-equiblocks | |
-equi_cerca | |
+equiblocks | No. Bloc de login en desús |
+equi_cerca | Sí. Implementa un hook per la cerca amb ApacheSolr |
 equi_links | |
 equi_sched | |
 equi_tagadelic | |
+excelimport | No. Servia per importar subscriptors als antics butlletins
 simplenews_sending_time | |
 teb_toolbox | |
 vistes_2011_xarxanet | |
