@@ -30,18 +30,18 @@ devel | 6.x-1.18 | 7.x-1.3 | No. Desactivat | |
 dhtml_menu | 6.x-3.5 | 7.x-1.0-beta1 | Sí | |
 drupalforfirebug | 6.x-1.3 | 7.x-1.4 | No. Desactivat | |
 elysia_cron | 6.x-2.1 | 7.x-2.1 | No. Desactivat | |
-fb_social | | | |
-fckeditor | | | |
-features | | | |
-feeds | | | |
-filefield | | | |
-filter_perms | | | |
-fivestar | | | |
-globalredirect | | | |
-gmap | | | |
-google_analytics | | | |
-google_analytics_counter | | | |
-google_analytics_reports | | | |
+fb_social | 6.x-1.0-beta9 | 7.x-2.0-beta4 (no recomanat) | Sí, tot i que cal buscar una solució millor | |
+fckeditor | 6.x-1.4 | | No. Desactivat | |
+features | 6.x-1.0 | 7.x-2.0 | Sí | |
+feeds | 6.x-1.0-beta11 | 7.x-2.0-alpha8 | Sí | | XN-FE001
+filefield | 6.x-3.10 | | Sí | D7 ja conté aquesta funcionalitat |
+filter_perms | 6.x-1.1 | 7.x-1.0 | Sí | |
+fivestar | 6.x-1.18 | 7.x-2.0-alpha2 | Sí | |
+globalredirect | 6.x-1.2 | 7.x-1.5 | Sí | |
+gmap | 6.x-2.0-beta5 | 7.x-2.8 | Sí | |
+google_analytics | 6.x-3.3 | 7.x-1.4 | Sí | |
+google_analytics_counter | 6.x-2.1 | 7.x-2.1 | Sí (previst) | |
+google_analytics_reports | 6.x-1.3 | 7.x-1.3 | Sí (previst) | |
 hierarchical_select | | | |
 imageapi | | | |
 imagecache | | | |
