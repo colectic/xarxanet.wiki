@@ -55,12 +55,12 @@ legal | 6.x-8.5 | 7.x-1.4 | Sí | |
 lightbox2 | 6.x-1.11 | 7.x-1.0-beta1 | Sí | |
 link | 6.x-2.9 | 7.x-1.2 | Sí | |
 linkimagefield | 6.x-1.0-beta2 | | Sí, diria que en butlletins | |
-location | | | |
-logintoboggan | | | |
-masquerade | | | |
-me | | | |
-megamenu | | | |
-menu_item_container | | | |
+location | 6.x-3.3 | 7.x-3.1 | Sí | |
+logintoboggan | 6.x-1.10 | 7.x-1.3 | Sí | |
+masquerade | 6.x-1.5 | 7.x-1.0-rc5 | Sí | |
+me | 6.x-2.7 | 7.x-1.1 | Sí | |
+megamenu | 6.x-2.0-beta2 | 7.x-1.x-dev (en desenvolupament) | Sí | |
+menu_item_container | 6.x-1.2 | | Revisar | |
 mimemail | | | |
 mobile_tools | | | |
 mollom | | | |
