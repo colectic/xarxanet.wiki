@@ -61,47 +61,45 @@ masquerade | 6.x-1.5 | 7.x-1.0-rc5 | Sí | |
 me | 6.x-2.7 | 7.x-1.1 | Sí | |
 megamenu | 6.x-2.0-beta2 | 7.x-1.x-dev (en desenvolupament) | Sí | |
 menu_item_container | 6.x-1.2 | | Revisar | |
-mimemail | | | |
-mobile_tools | | | |
-mollom | | | |
-node_clone | | | |
-nodevote | | | |
-oauth | | | |
-opengraph_meta | | | |
-page_title | | | |
-panels | | | |
-panels_tabs | | | |
-pathauto | | | |
-poormanscron | | | |
-print | | | |
-publishcontent | | | |
-recaptcha | | | |
-role_delegation | | | |
-searchbuilder | | | |
-search_config | | | |
-service_links | | | |
-shorturl | | | |
-simplenews | | | |
-simplenews_statistics | | | |
-subpath_alias | | | |
-tabs | | | |
-tagadelic | | | |
-tagadelic_views | | | |
-taxonomy_checker | | | |
-taxonomy_manager | | | |
-token | | | |
-transliteration | | | |
-tvi | | | |
-tweetbutton | | | |
-user_import | | | |
-viewfield | | | |
-views | | | |
-views_rotator | | | |
-votingapi | | | |
-webform | | | |
-webform_simplenews | | | |
-webform_validation | | | |
-wurfl | | | |
-xmlsitemap | | | |
+mimemail | 6.x-1.1 | 7.x-1.0-beta1 | Sí | |
+mobile_tools | 6.x-2.7 | 7.x-3.x-dev (en desenvolupament) | Sí | XN-MT001
+mollom | 6.x-2.4 | 7.x-2.8 | Sí | |
+node_clone | 6.x-1.0 | 7.x-1.0-rc1 | Sí | |
+nodevote | 6.x-1.0 | | Revisar | |
+oauth | 6.x-3.0-beta4 | 7.x-3.1 | Sí | |
+opengraph_meta | 6.x-1.4 | 7.x-1.3 | Sí | |
+page_title | 6.x-2.3 | 7.x-2.7 | Sí | |
+panels | 6.x-3.10 | 7.x-3.3 | Sí | |
+panels_tabs | 6.x-1.0-rc6 | 7.x-2.x-dev (en desenvolupament) | Sí | |
+pathauto | 6.x-1.6 | 7.x-1.2 | Sí | |
+poormanscron | 6.x-1.0 | | Desactivat | |
+print | 6.x-1.14 | 7.x-1.2 | Sí | |
+publishcontent | 6.x-1.4 | 7.x-1.2 | Sí | |
+recaptcha | 6.x-1.7 | 7.x-1.10 | Sí | |
+role_delegation | 6.x-1.4 | 7.x-1.1 | Sí | |
+search_config | 6.x-1.5 | 7.x-1.1-beta2 | Sí | |
+service_links | 6.x-2.0 | 7.x-2.3-beta1 | Sí. Tot i que es podria buscar alguna cosa millor | |
+shorturl | 6.x-1.3 | | Requerit per Simplenews Statistics | |
+simplenews | 6.x-2.0-alpha5 | 7.x-1.1 | Sí | |
+simplenews_statistics | 6.x-3.0-alpha5 | 7.x-1.x-dev (en desenvolupament) | Sí tot i que caldria revisar | |
+subpath_alias | 6.x-1.0 | | No. Desactivat | |
+tabs | 6.x-1.3 | | Revisar | |
+tagadelic | 6.x-1.3 | 7.x-2.x-dev (en desenvolupament) | Sí | |
+tagadelic_views | 6.x-1.2 | 7.x-2.x-dev (en desenvolupament) | Sí | |
+taxonomy_manager | 6.x-2.2 | 7.x-1.0 | Sí | |
+token | 6.x-1.18 | 7.x-1.5 | Sí | |
+transliteration | 6.x-3.0 | 7.x-3.1 | Sí | |
+tvi | 6.x-1.3 | 7.x-1.0-beta4 | Sí | |
+tweetbutton | 6.x-1.4 | 7.x-2.0-beta1 | Sí. Tot i que s'hauria d'unificar | |
+user_import | 6.x-2.4 | 7.x-2.1 | Sí | |
+viewfield | 6.x-1.0 | 7.x-2.0 | Sí | |
+views | 6.x-2.16 | 7.x-3.7 | Sí | |
+views_rotator | 6.x-1.0-alpha2 | | Revisar | |
+votingapi | 6.x-2.3 | 7.x-2.11 | Sí | |
+webform | 6.x-3.15 | 7.x-3.19 | Sí | |
+webform_simplenews | 6.x-1.0 | 7.x-1.x-dev (en desenvolupament) | Sí |
+webform_validation | 6.x-1.5 | 7.x-1.3 | Sí |
+wurfl | 6.x-1.0 | 7.x-1.x-dev (en desenvolupament) | Sí |
+xmlsitemap | 6.x-2.0-rc1 | 7.x-2.0-rc2 | Sí |
 
 ### Temes
