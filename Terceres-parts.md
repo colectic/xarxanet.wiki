@@ -42,19 +42,19 @@ gmap | 6.x-2.0-beta5 | 7.x-2.8 | Sí | |
 google_analytics | 6.x-3.3 | 7.x-1.4 | Sí | |
 google_analytics_counter | 6.x-2.1 | 7.x-2.1 | Sí (previst) | |
 google_analytics_reports | 6.x-1.3 | 7.x-1.3 | Sí (previst) | |
-hierarchical_select | | | |
-imageapi | | | |
-imagecache | | | |
-imagefield | | | |
-imagefield_crop | | | |
-insert_view | | | |
-job_scheduler | | | |
-jquery_ui | | | |
-jquery_update | | | |
-legal | | | |
-lightbox2 | | | |
-link | | | |
-linkimagefield | | | |
+hierarchical_select | 6.x-3.8 | 7.x-3.0-alpha6 | Sí | |
+imageapi | 6.x-1.10 | | Requerit per ImageCache | D7 ja conté la funcionalitat |
+imagecache | 6.x-2.0-beta12 | | Sí | D7 ja conté la funcionalitat |
+imagefield | 6.x-3.10 | | Sí | D7 ja conté la funcionalitat |
+imagefield_crop | 6.x-1.0 | 7.x-1.1 | Sí | |
+insert_view | 6.x-2.x-dev | 7.x-2.0 | Sí | |
+job_scheduler | 6.x-1.0-beta3 | 7.x-2.0-alpha3 | Sí | |
+jquery_ui | 6.x-1.4 | | Requerit per Panels In-Place Editor | D7 incorpora jquery
+jquery_update | 6.x-2.0-alpha1+7-dev | 7.x-2.3 | Ara mateix desactivat | |
+legal | 6.x-8.5 | 7.x-1.4 | Sí | | 
+lightbox2 | 6.x-1.11 | 7.x-1.0-beta1 | Sí | |
+link | 6.x-2.9 | 7.x-1.2 | Sí | |
+linkimagefield | 6.x-1.0-beta2 | | Sí, diria que en butlletins | |
 location | | | |
 logintoboggan | | | |
 masquerade | | | |
