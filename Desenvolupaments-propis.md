@@ -12,12 +12,12 @@ equi_cerca | Sí. Implementa un hook per la cerca amb ApacheSolr |
 equi_links | No. Enllaça paraules de tot el portal, no sembla que s'estigui utilitzant |
 equi_sched | Sí. Afegeix un camp de publicació automàtica als nodes, no sé si realment s'utilitza |
 equi_tagadelic | Sí. Investigar |
-excelimport | No. Servia per importar subscriptors als antics butlletins
-simplenews_sending_time | |
-teb_toolbox | |
-vistes_2011_xarxanet | |
-webform_custom_simplenews | |
-xarxanet_feeders | |
+excelimport | No. Servia per importar subscriptors als antics butlletins |
+simplenews_sending_time | Sí. Serveix per programar els enviaments de butlletins |
+teb_toolbox | Sí. Molt poques funcions |
+vistes_2011_xarxanet | Sí. Defineix les vistes 2011. No sé fins a quin punt cal migrar-lo |
+webform_custom_simplenews | Sí. Permet la subscripció temàtica al butlletí Actualitat |
+xarxanet_feeders | Sí. Requerit per custom / rss_portals_xarxanet |
 xarxanet_gestor | |
 xarxanet_recursos | |
 xarxanet_revisions | |
