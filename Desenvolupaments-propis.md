@@ -18,9 +18,16 @@ teb_toolbox | Sí. Molt poques funcions |
 vistes_2011_xarxanet | Sí. Defineix les vistes 2011. No sé fins a quin punt cal migrar-lo |
 webform_custom_simplenews | Sí. Permet la subscripció temàtica al butlletí Actualitat |
 xarxanet_feeders | Sí. Requerit per custom / rss_portals_xarxanet |
-xarxanet_gestor | |
-xarxanet_recursos | |
-xarxanet_revisions | |
-xarxanet_widgets | |
+xarxanet_gestor | Sí. Implementa només un menú i una view |
+xarxanet_recursos | Sí. Implementa el bloc de Recursos |
+xarxanet_revisions | Sí. Envia un mail quan s'ha revisat un contingut per part de Coordinació |
+xarxanet_widgets | Sí. Permet crear widgets per embedir amb els continguts de Xarxanet|
 
 ### Temes
+Tema     | En ús | Migrat
+--------- | ----- | ------
+Genesis | No |
+Genesis Xarxanet | No | 
+Genesis Xarxanet 3 | Sí |
+Mobile_xarxanet | Sí |
+Xarxanet | No |
