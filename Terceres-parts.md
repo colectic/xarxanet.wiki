@@ -60,7 +60,7 @@ logintoboggan | 6.x-1.10 | 7.x-1.3 | Sí | |
 masquerade | 6.x-1.5 | 7.x-1.0-rc5 | Sí | |
 me | 6.x-2.7 | 7.x-1.1 | Sí | |
 megamenu | 6.x-2.0-beta2 | 7.x-1.x-dev (en desenvolupament) | Sí | |
-menu_item_container | 6.x-1.2 | | Revisar | |
+menu_item_container | 6.x-1.2 | | No | |
 mimemail | 6.x-1.1 | 7.x-1.0-beta1 | Sí | |
 mobile_tools | 6.x-2.7 | 7.x-3.x-dev (en desenvolupament) | Sí | XN-MT001
 mollom | 6.x-2.4 | 7.x-2.8 | Sí | |
