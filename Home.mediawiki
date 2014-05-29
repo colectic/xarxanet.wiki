@@ -1,5 +1,5 @@
 * Core
-* [Mòduls i temes de terceres parts](wiki/Terceres parts)
+* [[Terceres parts|Mòduls i temes de terceres parts]]
 * [Desenvolupaments propis](wiki/Desenvolupaments propis)
 * [Pedaços](wiki/Pedaços)
 ** [Pedaços D7]
