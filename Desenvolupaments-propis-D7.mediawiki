@@ -12,3 +12,10 @@
 |}
 
 '''Temes'''
+{|
+!Mòdul !! Descripció 
+|-
+|Sasson Xarxanet||Aparença per al portal Xarxanet.org
+|-
+|Mobile Xarxanet||Aparença per al portal Xarxanet.org en versió mòbil
+|}
