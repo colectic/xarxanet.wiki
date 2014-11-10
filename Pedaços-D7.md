@@ -1,6 +1,9 @@
 ### Core
+Mòdul             | Codi     | Autor        | Descripció
+----------------- | -------- | ------------ | --------------------------------------------------------------
+Text | XN-TXT001 | @fcasanellas | Comptabilitza la llargada dels camps de text sense etiquetes HTML
 
-### Modules
+### Terceres parts
 Mòdul             | Codi     | Autor        | Descripció
 ----------------- | -------- | ------------ | --------------------------------------------------------------
 Megamenu | XN-MM001 | @fcasanellas | Modifica posició dels menús
@@ -10,4 +13,3 @@ Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
 Simplenews | XN-SN009 | @fcasanellas | Permet que simplenews_subscribe_user retorni $subscription
 Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funcionalitats de D7
 
-### Themes
