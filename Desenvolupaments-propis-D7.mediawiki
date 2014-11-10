@@ -7,6 +7,8 @@
 |Webform Custom Simplenews Component||Permet la subscripció temàtica al butlletí Actualitat
 |-
 |Mobile Detect Frontpage||Atribueix un frontpage determinat als dispositius mòbils
+|-
+|Teb Toolbox||Funcionalitats vàries
 |}
 
 '''Temes'''
