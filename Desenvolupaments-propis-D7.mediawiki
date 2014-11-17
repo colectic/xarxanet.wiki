@@ -8,6 +8,8 @@
 |-
 |Mobile Detect Frontpage||Atribueix un frontpage determinat als dispositius mòbils
 |-
+|Mobile Detect Switcher||Implement URL calls to switch between mobile and desktop themes
+|-
 |Teb Toolbox||Funcionalitats vàries
 |}
 
