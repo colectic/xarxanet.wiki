@@ -4,6 +4,8 @@
 |-
 |Simplenews Sending Time||Serveix per programar els enviaments de butlletins
 |-
+|Simplenews Service||XMLRPC Webservice for Simplenews module
+|-
 |Webform Custom Simplenews Component||Permet la subscripció temàtica al butlletí Actualitat
 |-
 |Mobile Detect Frontpage||Atribueix un frontpage determinat als dispositius mòbils
