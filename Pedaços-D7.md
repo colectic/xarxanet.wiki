@@ -9,6 +9,7 @@ Mòdul             | Codi     | Autor        | Descripció
 ----------------- | -------- | ------------ | --------------------------------------------------------------
 Megamenu | XN-MM001 | @fcasanellas | Modifica posició dels menús
 Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confirmació
+Simplenews | XN-SN002 | @fcasanellas | Trigger d'enviament
 Simplenews | XN-SN003 | @fcasanellas | Elimina el pas previ a la pagina de confirmació
 Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
 Simplenews | XN-SN009 | @fcasanellas | Permet que simplenews_subscribe_user retorni $subscription
