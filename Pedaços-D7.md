@@ -12,5 +12,6 @@ Simplenews | XN-SN001 | @fcasanellas | Personalització dels missatges de confir
 Simplenews | XN-SN003 | @fcasanellas | Elimina el pas previ a la pagina de confirmació
 Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
 Simplenews | XN-SN009 | @fcasanellas | Permet que simplenews_subscribe_user retorni $subscription
+Token | XN-TK001 | @fcasanellas | Prevé els tokens recursius (https://www.drupal.org/node/1058912#comment-7698369)
 Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funcionalitats de D7
 
