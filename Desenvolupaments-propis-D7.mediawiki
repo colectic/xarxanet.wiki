@@ -6,6 +6,8 @@
 |-
 |Simplenews Service||XMLRPC Webservice for Simplenews module
 |-
+|Simplenews Action||Provide actions for Simplenews
+|-
 |Webform Custom Simplenews Component||Permet la subscripció temàtica al butlletí Actualitat
 |-
 |Mobile Detect Frontpage||Atribueix un frontpage determinat als dispositius mòbils
