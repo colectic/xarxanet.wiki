@@ -14,6 +14,8 @@
 |-
 |Mobile Detect Switcher||Implement URL calls to switch between mobile and desktop themes
 |-
+Improved Content Overview||This module improve the content overview adding new filters and functions
+|-
 |Teb Toolbox||Funcionalitats vàries
 |}
 
