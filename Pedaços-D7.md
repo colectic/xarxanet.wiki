@@ -16,5 +16,5 @@ Simplenews | XN-SN009 | @fcasanellas | Permet que simplenews_subscribe_user reto
 Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funcionalitats de D7
 
 ### Pedaços externs
-* [https://www.drupal.org/node/241964 proposal: hook_node_filters]
+* [proposal: hook_node_filters](https://www.drupal.org/node/241964 )
 
