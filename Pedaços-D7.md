@@ -3,6 +3,7 @@ Mòdul             | Codi     | Autor        | Descripció
 ----------------- | -------- | ------------ | --------------------------------------------------------------
 Text | XN-TXT001 | @fcasanellas | Comptabilitza la llargada dels camps de text sense etiquetes HTML
 Text | XN-TXT002 | @fcasanellas | Limitació de caràcters no afecta a Entitats Administradores
+Node | XN-ND001 | @fcasanellas | Permet definir el tipus de camp en els filtres
 
 ### Terceres parts
 Mòdul             | Codi     | Autor        | Descripció
