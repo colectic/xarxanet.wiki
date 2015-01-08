@@ -5,6 +5,7 @@ Text | XN-TXT001 | @fcasanellas | Comptabilitza la llargada dels camps de text s
 Text | XN-TXT002 | @fcasanellas | Limitació de caràcters no afecta a Entitats Administradores
 Node | XN-ND001 | @fcasanellas | Permet definir el tipus de camp en els filtres
 Node | XN-ND002 | @fcasanellas | Oculta el filtratge per idioma ja que de moment només s'utilitza el català (TMP)
+Node | XN-ND003 | @fcasanellas | Permet exportar a CSV els continguts filtrats
 
 ### Terceres parts
 Mòdul             | Codi     | Autor        | Descripció
