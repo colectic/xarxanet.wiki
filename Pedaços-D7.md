@@ -18,6 +18,7 @@ Simplenews | XN-SN005 | @fcasanellas | Permet reenviar un butlletí de prova
 Simplenews | XN-SN009 | @fcasanellas | Permet que simplenews_subscribe_user retorni $subscription
 Simplenews | XN-SN010 | @fcasanellas | Mostra el valor de sent_subscriber_count a admin/content/simplenews
 Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funcionalitats de D7
+Simplenews Statistics | XN-SNS001 | @fcasanellas | Diverses correccions
 
 ### Pedaços externs
 * [proposal: hook_node_filters](https://www.drupal.org/node/241964 )
