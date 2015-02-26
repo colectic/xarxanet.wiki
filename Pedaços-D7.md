@@ -20,6 +20,7 @@ Simplenews | XN-SN010 | @fcasanellas | Mostra el valor de sent_subscriber_count 
 Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funcionalitats de D7
 Simplenews Statistics | XN-SNS001 | @fcasanellas | Diverses correccions
 Simplenews Statistics | XN-SNS002 | @fcasanellas | Afegeix "Total clicks" a les vistes
+Google Analytics Counter | XN-GAC001 | @fcasanellas | Afegeix un recompte de visites "recents"
 
 ### Pedaços externs
 * [proposal: hook_node_filters](https://www.drupal.org/node/241964)
