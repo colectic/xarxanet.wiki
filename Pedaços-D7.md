@@ -6,6 +6,7 @@ Text | XN-TXT002 | @fcasanellas | Limitació de caràcters no afecta a Entitats 
 Node | XN-ND001 | @fcasanellas | Permet definir el tipus de camp en els filtres
 Node | XN-ND002 | @fcasanellas | Oculta el filtratge per idioma ja que de moment només s'utilitza el català (TMP)
 Node | XN-ND003 | @fcasanellas | Permet exportar a CSV els continguts filtrats
+Node | XN-ND004 | @fcasanellas | Ordena per creació enlloc de per actualització
 
 ### Terceres parts
 Mòdul             | Codi     | Autor        | Descripció
