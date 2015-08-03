@@ -7,6 +7,7 @@ Node | XN-ND001 | @fcasanellas | Permet definir el tipus de camp en els filtres
 Node | XN-ND002 | @fcasanellas | Oculta el filtratge per idioma ja que de moment només s'utilitza el català (TMP)
 Node | XN-ND003 | @fcasanellas | Permet exportar a CSV els continguts filtrats
 Node | XN-ND004 | @fcasanellas | Ordena per creació enlloc de per actualització
+Comment | XN-CM001 | @fcasanellas | No retorna cap cadena quan no hi ha comentaris
 
 ### Terceres parts
 Mòdul             | Codi     | Autor        | Descripció
