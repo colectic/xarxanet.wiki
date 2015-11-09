@@ -29,4 +29,5 @@ Google Analytics Counter | XN-GAC001 | @fcasanellas | Afegeix un recompte de vis
 ### Pedaços externs
 * [proposal: hook_node_filters](https://www.drupal.org/node/241964)
 * [node_access breaks any query that has node table appearing twice with a left join](https://www.drupal.org/node/1349080)
+* [array_flip() [function.array-flip] issue in DrupalDefaultEntityController](https://www.drupal.org/files/entity-array_flip_warning-1102570-95.patch)
 
