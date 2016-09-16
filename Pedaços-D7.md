@@ -25,6 +25,7 @@ Webform Simplenews | XN-WSN001 | @fcasanellas | Actualitza el mòdul a les funci
 Simplenews Statistics | XN-SNS001 | @fcasanellas | Diverses correccions
 Simplenews Statistics | XN-SNS002 | @fcasanellas | Afegeix "Total clicks" a les vistes
 Google Analytics Counter | XN-GAC001 | @fcasanellas | Afegeix un recompte de visites "recents"
+Computed Field | XN-CF001 | @fcasanellas | Evita l'error quan no s'ha definit un tipus de display
 
 ### Pedaços externs
 * [proposal: hook_node_filters](https://www.drupal.org/node/241964)
