@@ -32,4 +32,5 @@ Mime Mail Compress | XN-MM001 | @fcasanellas | Evita que s'eliminin els elements
 * [node_access breaks any query that has node table appearing twice with a left join](https://www.drupal.org/node/1349080)
 * [array_flip() [function.array-flip] issue in DrupalDefaultEntityController](https://www.drupal.org/files/entity-array_flip_warning-1102570-95.patch)
 * [Xml stops working Uncaught exception 'XMLSitemapGenerationException' error](https://www.drupal.org/files/xmlsitemap-1435264-7.x-remove-getstatus_0.patch)
+* [Remove JS helper functions](https://www.drupal.org/files/issues/Issue_2454933.patch)
 
