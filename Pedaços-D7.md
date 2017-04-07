@@ -27,6 +27,7 @@ Simplenews Statistics | XN-SNS002 | @fcasanellas | Afegeix "Total clicks" a les 
 Google Analytics Counter | XN-GAC001 | @fcasanellas | Afegeix un recompte de visites "recents"
 Computed Field | XN-CF001 | @fcasanellas | Evita l'error quan no s'ha definit un tipus de display
 Mime Mail Compress | XN-MM001 | @fcasanellas | Evita que s'eliminin els elements amb display:none
+Media Browser Plus | XN-MBP001 | @fcasanellas | Elimina la selecció de directori en el primer pas
 ### Pedaços externs
 * [proposal: hook_node_filters](https://www.drupal.org/node/241964)
 * [node_access breaks any query that has node table appearing twice with a left join](https://www.drupal.org/node/1349080)
