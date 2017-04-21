@@ -34,4 +34,5 @@ Media Browser Plus | XN-MBP001 | @fcasanellas | Elimina la selecció de director
 * [array_flip() [function.array-flip] issue in DrupalDefaultEntityController](https://www.drupal.org/files/entity-array_flip_warning-1102570-95.patch)
 * [Xml stops working Uncaught exception 'XMLSitemapGenerationException' error](https://www.drupal.org/files/xmlsitemap-1435264-7.x-remove-getstatus_0.patch)
 * [Remove JS helper functions](https://www.drupal.org/files/issues/Issue_2454933.patch)
+* [Field Group Table - tableDrag - drag n drop rows](https://www.drupal.org/files/issues/field_group_multiple-tabledrag-1608208-6.patch)
 
