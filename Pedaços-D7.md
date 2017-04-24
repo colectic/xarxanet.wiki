@@ -35,4 +35,5 @@ Media Browser Plus | XN-MBP001 | @fcasanellas | Elimina la selecció de director
 * [Xml stops working Uncaught exception 'XMLSitemapGenerationException' error](https://www.drupal.org/files/xmlsitemap-1435264-7.x-remove-getstatus_0.patch)
 * [Remove JS helper functions](https://www.drupal.org/files/issues/Issue_2454933.patch)
 * [Field Group Table - tableDrag - drag n drop rows](https://www.drupal.org/files/issues/field_group_multiple-tabledrag-1608208-6.patch)
+* [Media Browser Plus - Clicking media root folder keeps loading ajax](https://www.drupal.org/files/issues/media_browser_plus-2860418.patch)
 
