@@ -8,6 +8,7 @@ Node | XN-ND002 | @fcasanellas | Oculta el filtratge per idioma ja que de moment
 Node | XN-ND003 | @fcasanellas | Permet exportar a CSV els continguts filtrats
 Node | XN-ND004 | @fcasanellas | Ordena per creació enlloc de per actualització
 Node | XN-ND005 | @fcasanellas | Mostra la data de creació enlloc de la d'actualització
+Node | XN-ND006 | @fcasanellas | Node_access breaks any query that has node table appearing twice with a left join
 Comment | XN-CM001 | @fcasanellas | No retorna cap cadena quan no hi ha comentaris
 
 ### Terceres parts
