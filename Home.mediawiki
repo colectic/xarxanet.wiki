@@ -1,5 +1,5 @@
 '''Versió Actual (D7)'''
-* Core: 7.31
+* Core: 7.59
 * [[Terceres parts D7|Mòduls i temes de terceres parts]]
 * [[Desenvolupaments propis D7|Desenvolupaments propis]]
 * [[Pedaços D7|Pedaços]]
