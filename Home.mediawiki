@@ -1,3 +1,6 @@
+'''Control de Releases'''
+* [[Releases|Releases]]
+
 '''Versió Actual (D7)'''
 * Core: 7.59
 * [[Terceres parts D7|Mòduls i temes de terceres parts]]
