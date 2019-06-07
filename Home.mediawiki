@@ -1,5 +1,6 @@
 '''Control de Releases'''
 * [[Releases|Releases]]
+* [[Releases Nonprofit|Releases Nonprofit]]
 
 '''Versió Actual (D7)'''
 * Core: 7.59
