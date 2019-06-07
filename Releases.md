@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.3.1-19.06.07
+* Afegit submodul xn19_nonprofit (nou tema de nonprofit)
+
 ## main.v.1.3.0-19.06.07
 * Versió v1.8.0-19.06.07 de xn17.
 * Ignorada carpeta virtual del nonprofit.xarxanet.local
