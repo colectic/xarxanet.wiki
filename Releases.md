@@ -1,14 +1,35 @@
 # Control de releases
-## main.v.1.0-18.10.08
-* Trets fitxers "revels" de mac. Actualitzat xn17.
 
-## main.v.1.1-18.10.23
-* Afegit module_filter
-* Core de Drupal actualitzat a la versió 7.60, tot mantenint el codi hardcodejat prèviament als següents fitxers:
-* Afegit mòdul custom_search
+## main.v.1.3.0-19.06.07
+* Versió v1.8.0-19.06.07 de xn17.
+* Ignorada carpeta virtual del nonprofit.xarxanet.local
+* Afegit el mòdul "Admin_views" per tal de millorar les eines de cerca de contingut a Nonprofit.
+* Instalada a la carpeta "modules" comuna a tots dos websites.
+* Creat i habilitat un nou mòdul custom, anomenat "addtoany_counter", per registrar a la BBDD el nº de vegades que s'ha compartit una pàgina i poder construir correctament el blockview "Els més compartits" de la Home.
+* Petit ajust de l'ample de la descripció dels themes al theme d'administració "Admin".
+* Modificats estils CSS del theme Admin.
+* Afegit el mòdul "panels_bootstrap_layout_builder" per construir Panels amb classes de Bootstrap a Nonprofit.
+* Afegits mòduls "pare" tant pel nou theme de Nonprofit, com pel seu backoffice.
+* Afegit també el mòdul "adminimal_admin_menu" com a millora de l'actual toolbar de Drupal a Nonprofit.
+* Afegides noves regles al .gitignore, relatives a Nonprofit.
+* Corregit un enllaç al butlletí "A l'Abast".
+* Corregit la diferència horària al camp 'data_i_hora' de l'inscripció als webinars.
+* Petites correccions al mòdul webform_mailing.
+* Actualitzat el mòdul 'Christmas' per evitar la decoració nadalenca a les pàgines d'administració.
+* Implementats els correus en HTML pel mòdul "webform_mailing".
+* Corregides dues petites errades de CSS al mòdul "Christmas".
+
 
 ## main.v.1.2-18.12.11
 * Recuperat codi per a afegir filters a la filtra de contingut via hook_node_admin_filter_query_alter
 * Revert estils de bloc d'opinio. Amagat modul wewbinar_mails
 * Mòdul de Nadal
 * mòdul custom "webform_mailing".
+
+## main.v.1.1-18.10.23
+* Afegit module_filter
+* Core de Drupal actualitzat a la versió 7.60, tot mantenint el codi hardcodejat prèviament als següents fitxers:
+* Afegit mòdul custom_search
+
+## main.v.1.0-18.10.08
+* Trets fitxers "revels" de mac. Actualitzat xn17.
