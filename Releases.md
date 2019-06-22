@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.3.2-19.06.22
+* Versió v1.9.0-19.06.18 de xn17
+
 ## main.v.1.3.1-19.06.07
 * Afegit submodul xn19_nonprofit (nou tema de nonprofit)
 
