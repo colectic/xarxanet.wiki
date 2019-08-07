@@ -1,14 +1,33 @@
 # Control de releases
 
+##main.v.1.4.3-19.07.02
+* 
+
+## main.v.1.4.2-19.07.01
+* Modificats els templates de la newsletter de Nonprofit que corregeixen petits errors i fet el canvi de mòdul de crop d'imatges.
+* Afegit un nou camp custom a certs formularis per millorar la prevenció anti-SPAM.
+
+## main.v.1.4.1-19.07.01
+* Afegits peus d'imatge al carrusels de "News", "Reviews" i "Opinions" de Nonprofit.
+* Correcions de CSS als carrusels esmentats a dalt.
+* Corregit el conflicte de CSS que feia que el selector de l'àmbit de la notícia quedés mal posicionat a la pantalla.
+
+## main.v.1.4.0-19.07.01
+* Afegit el mòdul "Manual_crop" a Nonprofit.
+* Afegides les llibreries necessàries per fer funcionar el mòdul "Manual_crop".
+
+## main.v.1.3.3-19.06.26
+* Afegit el mòdul "Adminimal_admin_menu" com a toolbar de Drupal.
+
 ## main.v.1.3.2-19.06.22
-* Versió v1.9.0-19.06.18 de xn17
+* Versió v1.9.0-19.06.18 de xn17.
 
 ## main.v.1.3.1-19.06.07
-* Afegit submodul xn19_nonprofit (nou tema de nonprofit)
+* Afegit submodul xn19_nonprofit (nou tema de nonprofit).
 
 ## main.v.1.3.0-19.06.07
 * Versió v1.8.0-19.06.07 de xn17.
-* Ignorada carpeta virtual del nonprofit.xarxanet.local
+* Ignorada carpeta virtual del nonprofit.xarxanet.local.
 * Afegit el mòdul "Admin_views" per tal de millorar les eines de cerca de contingut a Nonprofit.
 * Instalada a la carpeta "modules" comuna a tots dos websites.
 * Creat i habilitat un nou mòdul custom, anomenat "addtoany_counter", per registrar a la BBDD el nº de vegades que s'ha compartit una pàgina i poder construir correctament el blockview "Els més compartits" de la Home.
