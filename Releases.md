@@ -1,5 +1,18 @@
 # Control de releases
 
+## main.v.1.7.0-19.07.25
+* 
+
+## main.v.1.6.2-19.07.24
+* Fixat l'ample de la columna dreta del butlletí d'Actualitat a 373px.
+
+## main.v.1.6.1-19.07.24
+* Correcció dels marges als carrusels interiors de les pàgines de tipus "Recurs".
+
+## main.v.1.6.0-19.07.22
+* Ignorats fitxers del Visual Code Studio al gitignore.
+* Millora dels anchors de l'índex de les pàgines de Recursos.
+
 ## main.v.1.5.0-19.07.04
 * Implementació dels nous carrusels interiors a Nonprofit (a News, Reviews i Opinions).
 * Instal·lació del mòdul "Flexslider" (modificat per TOTHOMweb), a Nonprofit.
@@ -7,6 +20,7 @@
 * Afegit el mòdul "Field Formatter Settings" a Nonprofit.
 * Afegit el mòdul "Field Formatter Conditions (FFC)" a Nonprofit.
 * Eliminat el mòdul "Panels Bootstrap Layout" (en desús), a Nonprofit.
+* Modificat el mòdul "Custom Image Attributes", per fer servir l'atribut "alt" de les imatges com a peu de les mateixes.
 
 ## main.v.1.4.4-19.07.02
 * Corregits conflictes de CSS al theme XN17.
