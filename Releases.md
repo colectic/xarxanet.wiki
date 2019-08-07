@@ -1,5 +1,16 @@
 # Control de releases
 
+## main.v.1.5.0-19.07.04
+* Implementació dels nous carrusels interiors a Nonprofit (a News, Reviews i Opinions).
+* Instal·lació del mòdul "Flexslider" (modificat per TOTHOMweb), a Nonprofit.
+* Afegida la llibreria "Flexslider" a Nonprofit.
+* Afegit el mòdul "Field Formatter Settings" a Nonprofit.
+* Afegit el mòdul "Field Formatter Conditions (FFC)" a Nonprofit.
+* Eliminat el mòdul "Panels Bootstrap Layout" (en desús), a Nonprofit.
+
+## main.v.1.4.4-19.07.02
+* Corregits conflictes de CSS al theme XN17.
+
 ## main.v.1.4.3-19.07.02
 * Afegit un arxiu "template.php" buit al theme "sasson_nonprofit", per corregir un missatge d'error que dóna Drupal en no trobar-lo.
 
