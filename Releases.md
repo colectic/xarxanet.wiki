@@ -1,7 +1,18 @@
 # Control de releases
 
+## main.v.1.10.0-19.08.07
+* Modificació en el càlcul de la data que controla la llista de continguts que s'inclouen al butlletí d'Actualitat.
+
+## main.v.1.9.0-19.08.01
+* Reestructuració del model de caixa de les graelles.
+* Recuperació de la funcionalitat dels vídeos emergents a les caixes de les graelles.
+* Correccions de maquetació i CSS a la portada.
+
+## main.v.1.8.0-19.07.29 
+* Millores a la visualització dels filtres de la pàgina "/admin/content".
+
 ## main.v.1.7.0-19.07.25
-* 
+* Corregida la data d'enviament de la capçalera del butlletí A l'Abast.
 
 ## main.v.1.6.2-19.07.24
 * Fixat l'ample de la columna dreta del butlletí d'Actualitat a 373px.
