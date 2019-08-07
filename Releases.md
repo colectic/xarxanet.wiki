@@ -1,7 +1,7 @@
 # Control de releases
 
 ##main.v.1.4.3-19.07.02
-* 
+* Afegit un arxiu "template.php" buit al theme "sasson_nonprofit", per corregir un missatge d'error que dóna Drupal en no trobar-lo.
 
 ## main.v.1.4.2-19.07.01
 * Modificats els templates de la newsletter de Nonprofit que corregeixen petits errors i fet el canvi de mòdul de crop d'imatges.
