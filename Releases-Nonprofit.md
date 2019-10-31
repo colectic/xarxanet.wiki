@@ -1,5 +1,11 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.2.2-19.10.08
+* Correció d'uns forats blancs en les seccions ‘News’ i ‘Interviews’ de Nonprofit.
+
+## nonprofit.v.1.2.1-19.09.12
+* Hotfix per arreglar uns buits a les graelles de la Home i la pàgina Interviews, que han aparegut sobtadament.
+
 ## nonprofit.v.1.2.0-19.07.04
 * Afegides millores de CSS, pels nous peus d'imatge i carrusels interiors als continguts de News, Interviews i Opinions.
 
