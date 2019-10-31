@@ -1,5 +1,36 @@
 # Control de releases
 
+## main.v.1.11.0-19.10.30
+* Modificada l'aparença dels "slides" dels Monogràfics de portada, fent-los del mateix estil que al lloc web nuvol.com
+
+## main.v.1.10.9-19.10.17
+* Canvi del punter (HEAD), ara apuntant a la branca "màster" del repositori "xn17".
+
+## main.v.1.10.8-19.10.17
+* Correcció de la propietat "overflow" del text en el bloc "Els més llegits".
+
+## main.v.1.10.7-19.10.08
+* Corregits els errors de maquetació a les graelles de News i Interviews de Nonprofit.
+* No obstant, cal treure-ho del overrides.css i incorporar-ho als partials de SASS (pendent).
+
+## main.v.1.10.6-19.09.27
+* Eliminat el mòdul "views_dependent_filters".
+
+## main.v.1.10.5-19.09.27
+* Afegit un mòdul custom per controlar el valor i la visibilitat del desplegable "Tipus de notícia" de la pàgina "admin/content". Aquest mòdul, que consta només d'un petit script de Javascript, soluciona el errors apareguts a la versió anterior quan es volia filtrar per una altre tipus de contingut diferent a "Notícia".
+
+## main.v.1.10.4-19.09.26
+* Afegim un nou mòdul ("views_dependent_filters") pel filtre intern de continguts de tipus "Notícia".
+
+## main.v.1.10.3-19.09.24
+* Afegits els canvis necessaris per permetre contingut extern als Monogràfics de portada.
+
+## main.v.1.10.2-19.09.12
+* Hotfix per arreglar uns buits a les graelles de la Home i de la pàgina Interviews de Nonprofit.
+
+## main.v.1.10.1-19.08.08
+* Mòdul "Link" modificat. S'han afegit un munt de nous TLDs minoritaris a la llista definida a la constant anomenada "LINK_DOMAINS".
+
 ## main.v.1.10.0-19.08.07
 * Modificació en el càlcul de la data que controla la llista de continguts que s'inclouen al butlletí d'Actualitat.
 
