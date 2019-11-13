@@ -1,5 +1,12 @@
 # Control de releases
 
+## main.v.1.12.0-19.11.13
+* Afegit el logotip de LaviniaNext al footer.
+
+## main.v.1.11.1-19.11.04
+* Actualitzat el logo de Fundesplai.
+* Correcció d'un petit desperfecte al logo de Voluntaris.cat.
+
 ## main.v.1.11.0-19.10.30
 * Modificada l'aparença dels "slides" dels Monogràfics de portada, fent-los del mateix estil que al lloc web nuvol.com
 
