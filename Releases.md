@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.13.0-19.11.13
+* Modificat el nom i l'enllaç de Fundesplai a la template dels butlletins d'Actualitat i Finançament.
+
 ## main.v.1.12.0-19.11.13
 * Afegit el logotip de LaviniaNext al footer.
 
