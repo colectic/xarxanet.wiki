@@ -1,5 +1,10 @@
 # Control de releases
 
+## main.v.1.13.1-19.11.13
+*
+## main.v.1.13.1-19.11.13
+* Modificat l'aspecte de la notícia principal a portada i correcció d'un espai en blanc entre la imatge principal i el sumari, als articles d'Opinió.
+
 ## main.v.1.13.0-19.11.13
 * Modificat el nom i l'enllaç de Fundesplai a la template dels butlletins d'Actualitat i Finançament.
 
