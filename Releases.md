@@ -1,7 +1,8 @@
 # Control de releases
 
-## main.v.1.13.1-19.11.13
-*
+## main.v.1.13.2-19.11.13
+* Petita correcció en la opacitat de l'overlay de la notícia destacada a portada.
+
 ## main.v.1.13.1-19.11.13
 * Modificat l'aspecte de la notícia principal a portada i correcció d'un espai en blanc entre la imatge principal i el sumari, als articles d'Opinió.
 
