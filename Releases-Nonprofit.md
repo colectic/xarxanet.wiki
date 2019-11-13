@@ -1,7 +1,14 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.1-19.11.13
+* Petita correcció en la opacitat de l'overlay de la notícia destacada a portada.
+
+## nonprofit.v.1.3.0-19.11.13
+* Corregit l'espai entre la imatge principal dels articles d'Opinió i el sumari.
+* Modificat l'aparença del titular principal, d'igual manera a com està maquetat a Xarxanet.
+
 ## nonprofit.v.1.2.2-19.10.08
-* Correció d'uns forats blancs en les seccions ‘News’ i ‘Interviews’ de Nonprofit.
+* Correcció d'uns forats blancs en les seccions ‘News’ i ‘Interviews’ de Nonprofit.
 
 ## nonprofit.v.1.2.1-19.09.12
 * Hotfix per arreglar uns buits a les graelles de la Home i la pàgina Interviews, que han aparegut sobtadament.
