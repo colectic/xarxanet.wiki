@@ -1,5 +1,8 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.5-20.02.04
+* Canviats els estils d'imatge de la newsletter de Nonprofit.
+
 ## nonprofit.v.1.3.1-19.11.13
 * Petita correcció en la opacitat de l'overlay de la notícia destacada a portada.
 
