@@ -1,5 +1,9 @@
 # Control de releases
 
+## main.v.1.13.12-20.02.04
+* Canviats els estils d'imatge de la newsletter de Nonprofit.
+Ara les imatges no són tant allargassades i fan servir els estils que es fan servir també a la versió web dels articles.
+
 ## main.v.1.13.2-19.11.13
 * Petita correcció en la opacitat de l'overlay de la notícia destacada a portada de Nonprofit.
 
