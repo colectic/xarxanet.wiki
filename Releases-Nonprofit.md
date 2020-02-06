@@ -1,5 +1,12 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.7-20.02.06
+* Correcció definitiva als problemes de maquetació i de càrrega de presets d'imatge al butlletí de Nonprofit.
+
+## nonprofit.v.1.3.6-20.02.06
+* Correcció de la visualització de la newsletter i altres problemes derivats dels estils d'imatge.
+* Actualitzat el logo de Xarxanet al footer de la newsletter.
+
 ## nonprofit.v.1.3.5-20.02.04
 * Canviats els estils d'imatge de la newsletter de Nonprofit.
 
