@@ -1,5 +1,15 @@
 # Control de releases
 
+## main.v.1.13.15-20.02.06
+* Correcció definitiva als problemes de maquetació i de càrrega de presets d'imatge al butlletí de Nonprofit.
+
+## main.v.1.13.14-20.02.06
+* Correcció de la visualització de la newsletter i altres problemes derivats dels estils d'imatge.
+* Actualitzat el logo de Xarxanet al footer de la newsletter.
+
+## main.v.1.13.13-20.02.05
+* Corregida la mida del text i els margins als headings interiors, dintre del body d'un acte d'Agenda.
+
 ## main.v.1.13.12-20.02.04
 * Canviats els estils d'imatge de la newsletter de Nonprofit.
 Ara les imatges no són tant allargassades i fan servir els estils que es fan servir també a la versió web dels articles.
