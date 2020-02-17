@@ -1,5 +1,14 @@
 # Control de releases
 
+## main.v.1.13.18-20.02.17
+* Correcció de l'alçada de les imatges, a la graella d'autors d'Opinió. (A Firefox es veia malament).
+
+## main.v.1.13.17-20.02.07
+* Incrementat fins a 100 el nombre de suggeriments d'etiquetes a l'autocompletat de camps de taxonomia, a petició de Marta Fontanals.
+
+## main.v.1.13.16-20.02.07
+* Incrementat fins a 25 el nombre de suggeriments d'etiquetes a l'autocompletat de camps de taxonomia.
+
 ## main.v.1.13.15-20.02.06
 * Correcció definitiva als problemes de maquetació i de càrrega de presets d'imatge al butlletí de Nonprofit.
 
