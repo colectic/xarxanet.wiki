@@ -1,5 +1,8 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.8-20.02.17
+* Correcció de l'alçada de les imatges, a la graella d'autors d'Opinió. (A Firefox es veia malament).
+
 ## nonprofit.v.1.3.7-20.02.06
 * Correcció definitiva als problemes de maquetació i de càrrega de presets d'imatge al butlletí de Nonprofit.
 
