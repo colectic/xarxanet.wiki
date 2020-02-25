@@ -1,5 +1,8 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.9-20.02.25
+* Actualitzat el logotip al peu del butlletí. Ara és de color blanc.
+
 ## nonprofit.v.1.3.8-20.02.17
 * Correcció de l'alçada de les imatges, a la graella d'autors d'Opinió. (A Firefox es veia malament).
 
