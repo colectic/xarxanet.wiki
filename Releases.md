@@ -1,5 +1,11 @@
 # Control de releases
 
+## main.v.1.13.20-20.02.25
+* Actualitzat el logotip al peu del butlletí de Nonprofit. Ara és de color blanc.
+
+## main.v.1.13.19-20.02.25
+* Redefinits els estils CSS dels encapçalaments a les Agendes, per tal que es mostrin exactament igual que a les Notícies i Recursos, independentment de l'etiqueta HTML escollida.
+
 ## main.v.1.13.18-20.02.17
 * Correcció de l'alçada de les imatges, a la graella d'autors d'Opinió. (A Firefox es veia malament).
 
