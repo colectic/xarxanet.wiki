@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.13.21-20.02.28
+* Afegits estils CSS per al nou banner de Recursos Generals a la Home.
+
 ## main.v.1.13.20-20.02.25
 * Actualitzat el logotip al peu del butlletí de Nonprofit. Ara és de color blanc.
 
