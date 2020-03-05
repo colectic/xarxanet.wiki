@@ -1,5 +1,8 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.10-20.03.02
+* Actualitzat el logotip del peu del butlletí de Nonprofit. Ara és de color vermell.
+
 ## nonprofit.v.1.3.9-20.02.25
 * Actualitzat el logotip al peu del butlletí. Ara és de color blanc.
 
