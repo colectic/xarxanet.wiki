@@ -1,5 +1,24 @@
 # Control de releases
 
+## main.v.1.14.3-20.03.05
+* Eliminats els links amb les etiquetes de la caixa-model dels esdeveniments a la nova pàgina d'Agenda.
+* Corregit error amb la ruta de la icona "+" del botó "Més agendes".
+* Corregit error de superposició d'elements a l'enllaç d'afegir un nou esdeveniment a la nova pàgina d'Agenda.
+* Eliminat el text introductori a la nova pàgina d'Agenda.
+
+## main.v.1.14.2-20.03.04
+* Correccions a la maquetació de la nova pàgina d'agenda.
+* Aplicats canvis en pro de l'accessibilitat del model de caixa de la nova pàgina d'Agenda quan es fa zoom del text a 200%.
+
+## main.v.1.14.1-20.03.04
+* Aplicats els filtres per a Actes i Cursos barrejats a la nova pàgina d'Agenda.
+
+## main.v.1.14.0-20.03.04
+* Desplegament de la nova pàgina d'Agenda, mitjançant un mòdul custom. Encara en beta, a l'espera de la validació.
+
+## main.v.1.13.22-20.03.02
+* Actualitzat el logotip del peu del butlletí de Nonprofit. Ara és de color vermell.
+
 ## main.v.1.13.21-20.02.28
 * Afegits estils CSS per al nou banner de Recursos Generals a la Home.
 
