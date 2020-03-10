@@ -1,5 +1,14 @@
 # Control de releases
 
+## main.v.1.14.6-20.03.10
+* Ocultat el camp "Etiquetes" dels Add/Edit forms, a petició de M. Fontanals.
+
+## main.v.1.14.5-20.03.10
+* Es canvia la url de la nova pàgina d'Agenda implementada mitjançant la Form API de Drupal 7, una vegada s'ha aprovat disseny i funcionalitats.
+
+## main.v.1.14.4-20.03.10
+* Es tornen a incloure els links amb les etiquetes de la caixa-model dels esdeveniments.
+
 ## main.v.1.14.3-20.03.05
 * Eliminats els links amb les etiquetes de la caixa-model dels esdeveniments a la nova pàgina d'Agenda.
 * Corregit error amb la ruta de la icona "+" del botó "Més agendes".
