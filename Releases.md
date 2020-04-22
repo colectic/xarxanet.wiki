@@ -1,5 +1,15 @@
 # Control de releases
 
+## main.v.1.15.2-20.04.22
+* Afegit fitxer de seguretat "OpenBugBounty".
+
+## main.v.1.15.1-20.04.22
+* Canviada la data a partir de la qual es farà servir el nou disseny del butlletí A l'Abast.
+Data establerta al 23 d'abril de 2020.
+
+## main.v.1.15.0-20.04.22
+* Deploy del nou disseny del butlletí A l'Abast.
+
 ## main.v.1.14.6-20.03.10
 * Ocultat el camp "Etiquetes" dels Add/Edit forms, a petició de M. Fontanals.
 
