@@ -1,5 +1,8 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.3.11-20.04.27
+* Eliminat codi obsolet i que potencialment entra en conflicte amb comandes drush executades al terminal.
+
 ## nonprofit.v.1.3.10-20.03.02
 * Actualitzat el logotip del peu del butlletí de Nonprofit. Ara és de color vermell.
 
