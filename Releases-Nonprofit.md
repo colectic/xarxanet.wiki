@@ -1,5 +1,9 @@
 # Control de releases NonProfit
 
+## nonprofit.v.1.4.0-20.04.27
+* Aplicats els mateixos estils CSS als titulars del carrusel de Monogràfics que a Xarxanet.
+* Actualitzats els plugins npm i les vulnerabilitats trobades.
+
 ## nonprofit.v.1.3.11-20.04.27
 * Eliminat codi obsolet i que potencialment entra en conflicte amb comandes drush executades al terminal.
 
