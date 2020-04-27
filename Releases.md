@@ -1,5 +1,12 @@
 # Control de releases
 
+## main.v.1.15.4-20.04.27
+* Actualitzats els enllaços de Twitter, Facebook i Contacte, al peu del nou butlletí A l'Abast (versió web i newsletter).
+
+## main.v.1.15.3-20.04.27
+* Afegida la regió dels tres banners a la part inferior del nou butlletí A l'Abast.
+* Inclou petits canvis sense rellevància a Nonprofit.
+
 ## main.v.1.15.2-20.04.22
 * Afegit fitxer de seguretat "OpenBugBounty".
 
