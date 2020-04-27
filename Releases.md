@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.16.0-20.04.27
+* Aplicats els mateixos estils CSS als titulars del carrusel de Monogràfics que a Xarxanet.
+
 ## main.v.1.15.4-20.04.27
 * Actualitzats els enllaços de Twitter, Facebook i Contacte, al peu del nou butlletí A l'Abast (versió web i newsletter).
 
