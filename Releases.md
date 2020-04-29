@@ -1,5 +1,11 @@
 # Control de releases
 
+## main.v.1.16.2-20.04.29
+* Afegit el target blank al enllaç del banner de l'especial pel COVID-19.
+
+## main.v.1.16.1-20.04.29
+* Finalitzat l'especial sobre el COVID-19 i elements relacionats amb aqueta landing.
+
 ## main.v.1.16.0-20.04.27
 * Aplicats els mateixos estils CSS als titulars del carrusel de Monogràfics que a Xarxanet.
 
