@@ -1,5 +1,28 @@
 # Control de releases
 
+## main.v.1.16.9-20.05.04
+* Actualitzades les imatges al peu del butlletí A l'Abast.
+* S'han actualitzat també les templates corresponents.
+
+## main.v.1.16.8-20.05.04
+* Enllestit un nou mòdul custom, per limitar el nombre de caràcters permesos al camp Title de les notícies.
+
+## main.v.1.16.7-20.05.04
+* Actualitzat novament el logotip de TOTHOMweb al footer (s'ha canviat el nom del fitxer, perquè no l'agafava).
+
+## main.v.1.16.6-20.05.04
+* Finalitzats els darrers canvis i modificacions a aplicar al nou butlletí A l'Abast.
+* Actualitzat el logotip de Tothomweb al footer.
+
+## main.v.1.16.5-20.04.30
+* Finalitzat el disseny en HTML del banner d'Acompanyaments.
+
+## main.v.1.16.4-20.04.30
+* Revertint la template del butlletí a l'Abast a l'antic template.
+
+## main.v.1.16.3-20.04.30
+* Revertint la data de release del nou format del butlletí a l'Abast.
+
 ## main.v.1.16.2-20.04.29
 * Afegit el target blank al enllaç del banner de l'especial pel COVID-19.
 
