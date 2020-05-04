@@ -1,4 +1,6 @@
 # Control de releases
+## main.v.1.16.10-20.05.05
+* Fix vulnerabilitat de seguretat XSS
 
 ## main.v.1.16.9-20.05.04
 * Actualitzades les imatges al peu del butlletí A l'Abast.
