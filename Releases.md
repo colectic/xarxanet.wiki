@@ -1,4 +1,8 @@
 # Control de releases
+
+## main.v.1.16.11-20.05.13
+* Actualitzat el link de Twitter al butlletí A l'Abast.
+
 ## main.v.1.16.10-20.05.05
 * Fix vulnerabilitat de seguretat XSS
 
