@@ -1,5 +1,24 @@
 # Control de releases
 
+## main.v.1.16.16-20.05.14
+* Canviat el protocol de la url base en les templates dels butlletins modificats recentment. Amb https, certes imatges no carreguen bé.
+* S'elimina l'antiga template del Butlletí A l'Abast.
+* S'afegeixen els darrers canvis incorporats al theme xn17.
+
+## main.v.1.16.15-20.05.14
+* Afegida la càrrega automàtica (per Node reference) de continguts de Agenda i Documents de Biblioteca al butlletí de Finançament.
+
+## main.v.1.16.14-20.05.13
+* Corregida la ruta del preload de les fonts.
+
+## main.v.1.16.13-20.05.13
+* Afegida una condició per limitar el preload de les fonts només a l'entorn de producció.
+* S'han mogut tots els <scripts> al final del <body>, per optimitzar la renderització de les pàgines.
+* Eliminats alguns console.log() d'un mòdul custom.
+
+## main.v.1.16.12-20.05.13
+* Millores en la càrrega de les fonts del lloc web.
+
 ## main.v.1.16.11-20.05.13
 * Actualitzat el link de Twitter al butlletí A l'Abast.
 
