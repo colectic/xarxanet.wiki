@@ -1,7 +1,10 @@
 # Control de releases
 
-## main.v.1.17.2-20.05.18
+## main.v.1.17.3-20.05.18
 *
+## main.v.1.17.3-20.05.18
+* Finalitzada la integració del mòdul custom "Tothomweb_agenda" amb el mòdul contrib "Lazy".
+
 ## main.v.1.17.2-20.05.18
 * Feta una modificació al mòdul Lazy per assegurar que les llibreries són carregades al DOM.
 El mòdul original presenta un bug pel qual les llibreries no es carreguen a la pàgina en cap cas.
