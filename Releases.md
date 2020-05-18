@@ -1,5 +1,21 @@
 # Control de releases
 
+## main.v.1.17.2-20.05.18
+*
+## main.v.1.17.2-20.05.18
+* Feta una modificació al mòdul Lazy per assegurar que les llibreries són carregades al DOM.
+El mòdul original presenta un bug pel qual les llibreries no es carreguen a la pàgina en cap cas.
+
+## main.v.1.17.1-20.05.18
+* Ocultació del panell de cookies dins la finestra modal que conté l'interstitial.
+
+## main.v.1.17.0-20.05.15
+* Modificat el mòdul Splashify, per tal d'afegir un distintiu a l'overlay i el Colorbox que genera, i no interferir en els altres Colorbox del site.
+* S'afegeixen estils CSS i noves templates, provinents del theme.
+
+## main.v.1.16.17-20.05.14
+* Afegit LazyLoad al lloc web. Inclou mòdul i llibreria BLazy. (Calen modificacions per fer funcionar el LazyLoad de les imatges).
+
 ## main.v.1.16.16-20.05.14
 * Canviat el protocol de la url base en les templates dels butlletins modificats recentment. Amb https, certes imatges no carreguen bé.
 * S'elimina l'antiga template del Butlletí A l'Abast.
