@@ -1,7 +1,8 @@
 # Control de releases
 
-## main.v.1.17.3-20.05.18
-*
+## main.v.1.17.4-20.05.18
+* Afegida integració del mòdul custom "Tothomweb_agenda" amb el mòdul contrib "Lazy", per a esdeveniments d'Agenda que són carregats amb AJAX.
+
 ## main.v.1.17.3-20.05.18
 * Finalitzada la integració del mòdul custom "Tothomweb_agenda" amb el mòdul contrib "Lazy".
 
