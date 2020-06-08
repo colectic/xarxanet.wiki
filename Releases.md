@@ -1,5 +1,8 @@
 # Control de releases
 
+## main.v.1.17.5-20.06.08
+* Afegit un enllaç al bloc de la Biblioteca, a la Homepage.
+
 ## main.v.1.17.4-20.05.18
 * Afegida integració del mòdul custom "Tothomweb_agenda" amb el mòdul contrib "Lazy", per a esdeveniments d'Agenda que són carregats amb AJAX.
 
