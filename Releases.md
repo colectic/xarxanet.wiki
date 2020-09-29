@@ -1,5 +1,14 @@
 # Control de releases
 
+## main.v.1.18.2-20.09.29
+* Modificació dels selectors de la funció "addCaptionToTable".
+
+## main.v.1.18.1-20.09.29
+* XARXANET-368: Afegides modificacions i correccions d'accessibilitat.
+
+## main.v.1.18.0-20.09.29
+* Merge de scripts npm & yarn
+
 ## main.v.1.17.5-20.06.08
 * Afegit un enllaç al bloc de la Biblioteca, a la Homepage.
 
