@@ -1,5 +1,21 @@
 # Control de releases
 
+## main.v.1.18.6-20.10.19
+* XARXANET-374: Millora de la presentació dels camps als actes d'Agenda.
+
+## main.v.1.18.5-20.10.19
+* XARXANET-374: Modificació de la renderització de camp "Enllaç", al tipus de contingut "Event" (Agenda).
+
+## main.v.1.18.4-20.10.07
+* Adaptació del codi al standards de Drupal.
+* Fet el mapejat entre el id's del termes de taxonomia de 'ambit_noticies' i 'ambit_recursos'.
+* Finalitzada la inclusió de Recursos als blocs de notícies personalitzades dels butlletins.
+* Canviat l'ordre de visualització: primer es mostraran el Recursos, i després, les Notícies; de més recent a més antic.
+* Petits canvis i millora de la documentació en línia.
+
+## main.v.1.18.3-20.10.01
+* XARXANET-370: Correccions d'accessibilitat II.
+
 ## main.v.1.18.2-20.09.29
 * Modificació dels selectors de la funció "addCaptionToTable".
 
