@@ -1,7 +1,11 @@
 # Control de releases
 
-
 ## main.v.1.18.8-20.11.03
+* S'han desfet els canvis a l'espai entre imatge i titular a les graelles.
+* Fetes millores poc substancials de maquetació a les Notícies (viewports Mobile).
+* Afegit <title> personalitat a la pàgina d'Agenda.
+
+## main.v.1.18.9-20.11.03
 * XARXANET-381: Reducció de l'espai entre imatge i titular a les graelles.
 * XARXANET-381: Ocultació dels menús dels portals de Recursos i Notícies.
 
