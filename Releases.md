@@ -1,7 +1,7 @@
 # Control de releases
 
 
-##main.v.1.18.8-20.11.03
+## main.v.1.18.8-20.11.03
 * Reducció de l'espai entre imatge i titular a les graelles.
 * Ocultació dels menús dels portals de Recursos i Notícies.
 
