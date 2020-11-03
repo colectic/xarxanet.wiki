@@ -1,5 +1,10 @@
 # Control de releases
 
+
+##main.v.1.18.8-20.11.03
+* Reducció de l'espai entre imatge i titular a les graelles.
+* Ocultació dels menús dels portals de Recursos i Notícies.
+
 ## main.v.1.18.6-20.10.19
 * XARXANET-374: Millora de la presentació dels camps als actes d'Agenda.
 
