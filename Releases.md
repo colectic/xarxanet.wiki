@@ -1,5 +1,16 @@
 # Control de releases
 
+## main.v.1.18.11-20.11.06
+* Correcció al views_slideshow de notícies i recursos, evitant una separació excessiva entre les imatges i el titular. 
+* Correcció de la maquetació de les imatges quadrades dels autors/es.
+
+## main.v.1.18.10-20.11.04
+* Fetes millores de maquetació a Notícies i Recursos.
+
+## main.v.1.18.9-20.11.03
+* Aplicades millores a la maquetació de les Notícies en versió Mobile.
+* Afegit el <title> a la pàgina d'agenda.
+
 ## main.v.1.18.8-20.11.03
 * S'han desfet els canvis a l'espai entre imatge i titular a les graelles.
 * Fetes millores poc substancials de maquetació a les Notícies (viewports Mobile).
