@@ -16,7 +16,7 @@
 ## main.v.1.20.4-20.12.04'
 * Afegit un fieldset per a una millor accessibilitat del selector de modalitat al cercador d'Agenda.
 
-##main.v.1.20.3-20.12.04
+## main.v.1.20.3-20.12.04
 * Afegida la url de configuració del mòdul Tothomweb Sitemap.
 
 ## main.v.1.20.2-20.12.04
