@@ -34,7 +34,7 @@
 ## main.v.1.20.0-20.12.01
 * Afegides les darreres millores d'accessibilitat.
 * Afegit un nou mòdul custom que controlarà diverses millores de CSS i de funcionalitat al theme d'administració del lloc web.
-
+ 
 ## main.v.1.19.1-20.11.12
 * Modificacions al CSS i JS del node-add i node-edit forms per d'amagar el formulari d'Àlies d'URL i l'Slug del Yoast SEO.
 
