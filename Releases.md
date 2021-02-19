@@ -1,5 +1,47 @@
 # Control de releases
 
+## main.v.1.22.0-21.02.19
+* Afegit el theme d'administració "Ember".
+* Afegides personalitzacions al theme d'administració "Ember".
+
+## main.v.1.21.0-21.02.09
+* Afegits nous estils CSS a la pàgina de Webinars.
+
+## main.v.1.20.6-20.12.14
+* Amagat, per CSS, tot el vertical tab referent a les Metatags a petició de l'Oriol, per evitar confusions en quelcom que les entitats no han de modificar.
+
+## main.v.1.20.5-20.12.14
+* Modificació del mòdul Yoast SEO, adaptat a les necessitats del projecte xarxanet.org.
+
+## main.v.1.20.4-20.12.04'
+* Afegit un fieldset per a una millor accessibilitat del selector de modalitat al cercador d'Agenda.
+
+##main.v.1.20.3-20.12.04
+* Afegida la url de configuració del mòdul Tothomweb Sitemap.
+
+## main.v.1.20.2-20.12.04
+* Afegits els estils CSS per la pàgina del Mapa web.
+* Afegit un formulari al back-office per facilitar la configuració del mòdul.
+* Finalitzat el desenvolupament del custom module que genera el mapa del web.
+* Primera temptativa de mapa web amb Blocks.
+
+## main.v.1.20.1-20.12.03
+* Aplicació de les darreres correccions d'accessibilitat.
+* Millores en l'accessibilitat dels formularis i correccions vàries.
+* Afegida una funció que modifica l'atribut "for" dels labels de tots els camps amb l'editor CKEditor.
+* Correcció dels labels al formulari d'Agenda.
+
+## main.v.1.20.0-20.12.01
+* Afegides les darreres millores d'accessibilitat.
+* Afegit un nou mòdul custom que controlarà diverses millores de CSS i de funcionalitat al theme d'administració del lloc web.
+
+## main.v.1.19.1-20.11.12
+* Modificacions al CSS i JS del node-add i node-edit forms per d'amagar el formulari d'Àlies d'URL i l'Slug del Yoast SEO.
+
+## main.v.1.19.0-20.11.10
+* Actualització del mòdul Metatag a la seva darrera versió (requerit pel mòdul Yoast SEO).
+* Instal·lació del mòdul Yoast SEO.
+
 ## main.v.1.18.11-20.11.06
 * Correcció al views_slideshow de notícies i recursos, evitant una separació excessiva entre les imatges i el titular. 
 * Correcció de la maquetació de les imatges quadrades dels autors/es.
