@@ -1,5 +1,44 @@
 # Control de releases
 
+## main.v.1.24.9-21.06.04
+* Actualització del logotip de la Generalitat.
+
+## main.v.1.24.8-21.04.15'
+* Aplicada modificació a les condicions aplicades als nodes de Finançament que es recopilen al butlletí.
+
+## main.v.1.24.7-21.04.07
+* Modificats els estils CSS del popup de cookies.
+
+## main.v.1.24.6-21.03.25
+* Afegit el color corporatiu als enllaços, a la pàgina d'oferta de feina.
+
+## main.v.1.24.5-21.03.22
+* Eliminada a negreta a certs texts del llistat d'ofertes de feina.
+
+## main.v.1.24.4-21.03.17
+* Correcció d'un petit error a la validació del telèfon.
+
+## main.v.1.24.3-21.03.17
+* Implementats els valors per defecte al formulari.
+* Hi ha un bug no resolt a Drupal amb el default_value del elements de tipus text_format.
+* Afegit suport per a traduccions, nous texts d'ajuda, el reCaptcha, validació de tots els camps.
+
+## main.v.1.24.2-21.03.16
+* Afegit banner a la pàgines d'Ofertes de feina.
+* Substituïdes totes de referències a "treball" per "feina".
+* Afegits camps d'ajuda al formulari i remaquetació amb CSS Grid en substiució a Bootstrap.
+
+## main.v.1.24.1-21.03.15
+* Finalitzada la maquetació de les pàgines de tipus Oferta de Treball.
+* Finalitzada la maquetació del formulari i de la View amb les ofertes de feina.
+
+## main.v.1.24.0-21.03.12
+* Finalitzat el mòdul custom amb el formulari per publicar Ofertes de Treball.
+
+## main.v.1.23.0-21.03.11
+* Afegit el nou widget de GPDR i llurs estils CSS custom.
+* Afegit el mòdul module_missing_message_fixer.
+
 ## main.v.1.22.0-21.02.19
 * Afegit el theme d'administració "Ember".
 * Afegides personalitzacions al theme d'administració "Ember".
